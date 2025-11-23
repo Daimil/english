@@ -1,0 +1,194 @@
+/* Rose — gentle pink + wine accents (light, elegant) */
+:root {
+  --bg: #fff7fa;
+  --bg-soft: #fff2f6;
+  --bg-elevated: #ffffff;
+  --bg-card: #ffffff;
+  --accent: #e05685;
+  --accent-soft: rgba(224, 86, 133, 0.09);
+  --accent-strong: #d14679;
+  --accent-border: rgba(224, 86, 133, 0.6);
+  --text: #21222c;
+  --text-soft: #6a6c7a;
+  --border-subtle: #f2d7e0;
+  --shadow-soft: 0 18px 45px rgba(33, 34, 44, 0.1);
+}
+
+body {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+.lesson-sidebar {
+  background: linear-gradient(
+      162deg,
+      rgba(255, 242, 246, 0.98),
+      rgba(255, 242, 246, 0.96)
+    ),
+    radial-gradient(circle at top, var(--accent-soft), transparent 55%) !important;
+  border-right: 1px solid var(--border-subtle) !important;
+  backdrop-filter: blur(26px);
+}
+
+.lesson-main {
+  background: var(--bg-soft) !important;
+}
+
+.lesson-header {
+  background: var(--bg-soft) !important;
+  border-bottom: 1px solid var(--border-subtle) !important;
+}
+
+.card,
+.lesson-hero-card {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-subtle) !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.lesson-brand-badge {
+  background: linear-gradient(135deg, #ff6ea0, #ffb3cc) !important;
+  color: #5a0c2a;
+}
+
+a,
+.lesson-breadcrumb a {
+  color: var(--accent) !important;
+}
+
+.lesson-nav-link.active {
+  background: linear-gradient(
+    120deg,
+    var(--accent),
+    var(--accent-strong)
+  ) !important;
+  color: #411018 !important;
+  font-weight: 600 !important;
+  box-shadow: 0 10px 22px rgba(224, 86, 133, 0.25) !important;
+}
+
+.lesson-nav-link.active::before {
+  border-color: rgba(224, 86, 133, 0.3) !important;
+}
+
+.btn-primary {
+  background: linear-gradient(
+    120deg,
+    var(--accent),
+    var(--accent-strong)
+  ) !important;
+  border: none !important;
+  color: #411018 !important;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 10px 24px rgba(224, 86, 133, 0.3) !important;
+  transform: translateY(-1px) !important;
+}
+
+.btn-outline {
+  border: 1px solid rgba(106, 108, 122, 0.6) !important;
+  color: var(--text-soft) !important;
+  background: transparent !important;
+}
+
+.btn-outline[aria-disabled="true"] {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.btn-secondary {
+  background: radial-gradient(
+    circle at top left,
+    rgba(255, 242, 246, 0.9),
+    rgba(255, 255, 255, 0.95)
+  ) !important;
+  border-color: var(--border-subtle) !important;
+  color: var(--text) !important;
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, #fff5f9, #ffffff) !important;
+  border-color: var(--accent-border) !important;
+  box-shadow: 0 8px 20px rgba(33, 34, 44, 0.1) !important;
+  transform: translateY(-1px) !important;
+}
+
+.btn-small {
+  background: var(--accent-soft) !important;
+  border-color: var(--accent-border) !important;
+  color: var(--accent-strong) !important;
+}
+
+.btn-small:hover {
+  background: rgba(224, 86, 133, 0.16) !important;
+}
+
+.exercise-answer {
+  background: #fff1f6 !important;
+  border: 1px solid var(--border-subtle) !important;
+}
+
+.example-box {
+  background: #fff7fb !important;
+  border: 1px solid var(--border-subtle) !important;
+}
+
+.callout.info {
+  border-color: rgba(224, 86, 133, 0.5) !important;
+}
+
+.lesson-section {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.96),
+    rgba(255, 242, 246, 0.96)
+  ) !important;
+  border: 1px solid var(--border-subtle) !important;
+  box-shadow: 0 10px 26px rgba(33, 34, 44, 0.08) !important;
+}
+
+.dialogue {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-subtle) !important;
+}
+
+.self-check {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-subtle) !important;
+}
+
+.monospace {
+  background: #fff5f9 !important;
+  border: 1px solid var(--border-subtle) !important;
+}
+
+.simple-table th {
+  background: #fff5f9 !important;
+}
+
+.simple-table th,
+.simple-table td {
+  border: 1px solid rgba(242, 215, 224, 0.8) !important;
+}
+
+.structure-box {
+  border: 1px solid var(--accent-border) !important;
+  background: var(--accent-soft) !important;
+}
+
+.callout {
+  border: 1px solid rgba(224, 86, 133, 0.3) !important;
+  background: rgba(224, 86, 133, 0.05) !important;
+}
+
+.lesson-hero {
+  background: linear-gradient(135deg, #ffffff, #fff5f9) !important;
+  border: 1px solid var(--border-subtle) !important;
+  box-shadow: var(--shadow-soft) !important;
+}
+
+.lesson-meta span {
+  background: #fff5f9 !important;
+  border: 1px solid var(--border-subtle) !important;
+}

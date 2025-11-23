@@ -1,0 +1,249 @@
+/* Latte — creamy warm light + espresso accents (dark & light modes) */
+:root {
+  --bg: #18100c;
+  --bg-soft: #20140c;
+  --bg-elevated: #2b1a0f;
+  --bg-card: #301e13;
+
+  --accent: #f2c38b;
+  --accent-soft: rgba(242, 195, 139, 0.12);
+  --accent-strong: #e0a15d;
+  --accent-border: rgba(242, 195, 139, 0.85);
+
+  --text: #fff7ee;
+  --text-soft: #f1d6b4;
+
+  --border-subtle: #3f2615;
+  --shadow-soft: 0 18px 45px rgba(24, 14, 6, 0.9);
+}
+
+/* Light-mode overrides (when <body class="light">) */
+body.light {
+  --bg: #fdf6ed;
+  --bg-soft: #f7ecdd;
+  --bg-elevated: #ffffff;
+  --bg-card: #fffaf3;
+
+  --accent: #e19a5c;
+  --accent-soft: rgba(225, 154, 92, 0.12);
+  --accent-strong: #c57a3a;
+  --accent-border: rgba(225, 154, 92, 0.85);
+
+  --text: #231308;
+  --text-soft: #7b5a3b;
+
+  --border-subtle: #efd9c2;
+  --shadow-soft: 0 14px 35px rgba(92, 51, 24, 0.16);
+}
+
+/* BACKGROUND & TEXT */
+body {
+  background: radial-gradient(
+    circle at top left,
+    var(--bg-elevated),
+    var(--bg) 60%,
+    #000 100%
+  ) !important;
+  color: var(--text) !important;
+}
+
+/* SIDEBAR */
+.lesson-sidebar {
+  background: linear-gradient(
+      165deg,
+      rgba(48, 28, 16, 0.98),
+      rgba(24, 14, 8, 0.97)
+    ),
+    radial-gradient(circle at top, var(--accent-soft), transparent 55%) !important;
+
+  border-right: 1px solid var(--border-subtle) !important;
+  backdrop-filter: blur(26px);
+}
+
+/* MAIN AREA */
+.lesson-main {
+  background: var(--bg-soft) !important;
+}
+
+.lesson-header {
+  background: var(--bg-soft) !important;
+  border-bottom: 1px solid var(--border-subtle) !important;
+}
+
+/* CARDS */
+.card,
+.lesson-hero-card {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-subtle) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+/* BRAND BADGE */
+.lesson-brand-badge {
+  background: linear-gradient(135deg, #f2c38b, #f6d7a8) !important;
+  color: #3a1c07;
+}
+
+/* LINKS */
+a,
+.lesson-breadcrumb a {
+  color: var(--accent) !important;
+}
+
+/* NAVIGATION HIGHLIGHT */
+.lesson-nav-link.active {
+  background: linear-gradient(
+    120deg,
+    var(--accent),
+    var(--accent-strong)
+  ) !important;
+
+  color: #2a1809 !important;
+  font-weight: 600 !important;
+
+  box-shadow: 0 12px 26px rgba(242, 195, 139, 0.34) !important;
+}
+
+.lesson-nav-link.active::before {
+  border-color: rgba(255, 248, 240, 0.5) !important;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: linear-gradient(
+    120deg,
+    var(--accent),
+    var(--accent-strong)
+  ) !important;
+  border: none !important;
+  color: #2b1808 !important;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 8px 22px rgba(242, 195, 139, 0.45) !important;
+  transform: translateY(-1px) !important;
+}
+
+.btn-outline {
+  border: 1px solid rgba(249, 224, 196, 0.7) !important;
+  color: var(--text-soft) !important;
+  background: transparent !important;
+}
+
+.btn-outline[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.btn-secondary {
+  background: radial-gradient(
+    circle at top left,
+    rgba(249, 224, 196, 0.18),
+    rgba(38, 22, 12, 0.98)
+  ) !important;
+  border-color: rgba(249, 224, 196, 0.55) !important;
+  color: var(--text) !important;
+}
+
+.btn-secondary:hover {
+  background: radial-gradient(
+    circle at top left,
+    rgba(255, 239, 220, 0.22),
+    rgba(38, 22, 12, 0.98)
+  ) !important;
+  border-color: var(--accent-border) !important;
+}
+
+.btn-small {
+  background: var(--accent-soft) !important;
+  border: 1px solid var(--accent-border) !important;
+  color: var(--accent-strong) !important;
+}
+
+.btn-small:hover {
+  background: rgba(242, 195, 139, 0.2) !important;
+}
+
+/* EXERCISE ANSWERS */
+.exercise-answer {
+  background: rgba(32, 19, 10, 0.96) !important;
+  border: 1px solid var(--border-subtle) !important;
+}
+
+/* EXAMPLE BOXES */
+.example-box {
+  background: #26160d !important;
+  border: 1px solid var(--border-subtle) !important;
+}
+
+/* CALLOUTS */
+.callout {
+  background: radial-gradient(
+    circle at top left,
+    rgba(242, 195, 139, 0.16),
+    rgba(25, 14, 7, 0.96)
+  ) !important;
+  border: 1px solid rgba(249, 224, 196, 0.18) !important;
+}
+
+.callout.info {
+  border-color: rgba(242, 195, 139, 0.52) !important;
+}
+
+/* SECTIONS */
+.lesson-section {
+  background: linear-gradient(
+    135deg,
+    rgba(46, 27, 15, 0.96),
+    rgba(24, 14, 8, 0.98)
+  ) !important;
+  border: 1px solid var(--border-subtle) !important;
+  box-shadow: 0 14px 35px rgba(18, 9, 3, 0.8) !important;
+}
+
+/* SPECIAL BLOCKS */
+.dialogue,
+.self-check {
+  background: rgba(40, 24, 13, 0.96) !important;
+  border: 1px solid var(--border-subtle) !important;
+}
+
+.monospace {
+  background: rgba(30, 18, 10, 0.95) !important;
+  border: 1px solid rgba(249, 224, 196, 0.3) !important;
+}
+
+/* TABLES */
+.simple-table th {
+  background: rgba(38, 22, 12, 0.96) !important;
+}
+
+.simple-table th,
+.simple-table td {
+  border: 1px solid rgba(249, 224, 196, 0.45) !important;
+}
+
+/* STRUCTURE BOX */
+.structure-box {
+  background: var(--accent-soft) !important;
+  border: 1px solid var(--accent-border) !important;
+}
+
+/* HERO HEADER */
+.lesson-hero {
+  background: radial-gradient(
+      circle at top left,
+      rgba(242, 195, 139, 0.25),
+      transparent 55%
+    ),
+    linear-gradient(135deg, rgba(46, 27, 15, 0.96), rgba(32, 20, 11, 0.96)) !important;
+
+  border: 1px solid rgba(249, 224, 196, 0.45) !important;
+  box-shadow: var(--shadow-soft) !important;
+}
+
+/* META TAGS */
+.lesson-meta span {
+  background: rgba(30, 18, 10, 0.92) !important;
+  border: 1px solid rgba(249, 224, 196, 0.35) !important;
+}
